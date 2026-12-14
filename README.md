@@ -47,3 +47,9 @@ entrada por voz e suporte multilíngue.
 
 This repository presents the application.
 The source code is proprietary.
+
+## Galleria
+
+![Codice Fiscale Smart](3840-1646.png)
+![Funzionalità](Banner%20promozionale%20Codice%20Fiscale%20Smart-3.png)
+![Verifica](Codice%20Fiscale%20Smart_%20Verifica%20Diretta-1.png)
