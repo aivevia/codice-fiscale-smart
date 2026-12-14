@@ -41,5 +41,9 @@ entrada por voz e suporte multilíngue.
 
 © 2026 AIVEVIA. All rights reserved.
 
+## 📲 Download
+
+[![App Store](https://img.shields.io/badge/Download-App%20Store-black?logo=apple)](https://apps.apple.com/it/app/codice-fiscale-smart/id6844569853)
+
 This repository presents the application.
 The source code is proprietary.
