@@ -1,2 +1,45 @@
-# codice-fiscale-smart
-Codice Fiscale Smart by AIVEVIA. Calcolo del codice fiscale italiano, verifica tramite Agenzia delle Entrate, dettatura vocale, supporto multilingue e strumenti digitali. Italian tax code calculator, codice fiscale verification, voice input and multilingual utilities for Android and iOS.
+
+# Codice Fiscale Smart – AIVEVIA
+
+**Calcola il tuo codice fiscale in pochi secondi.**
+
+## Funzionalità
+
+- Calcolo del codice fiscale italiano
+- Collegamento alla verifica Agenzia delle Entrate
+- Dettatura vocale
+- Supporto multilingue
+- Strumenti digitali
+- Android e iOS
+
+## 🇬🇧 English
+
+Italian tax code calculator with voice input,
+multilingual support and verification tools.
+
+## 🇪🇸 Español
+
+Calculadora del código fiscal italiano con
+entrada por voz y herramientas de verificación.
+
+## 🇵🇹 Português
+
+Calculadora do código fiscal italiano com
+entrada por voz e suporte multilíngue.
+
+## Official App
+
+[![AIVEVIA](https://img.shields.io/badge/AIVEVIA-Codice%20Fiscale%20Smart-blue)](https://aivevia.com/?utm_source=github&utm_medium=referral&utm_campaign=codice-fiscale-smart)
+
+## Developed by AIVEVIA
+
+- [Official website](https://aivevia.com/)
+- [GitHub](https://github.com/aivevia)
+- [LinkedIn](https://www.linkedin.com/company/aivevia/)
+
+## Copyright
+
+© 2026 AIVEVIA. All rights reserved.
+
+This repository presents the application.
+The source code is proprietary.
